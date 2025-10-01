@@ -1,0 +1,8 @@
+Looking for BenchScope demos section that has:
+1. Three demo video cards
+2. Currently using md:grid-cols-2 (causing the problem)
+3. Should be md:grid-cols-3 (to fix it)
+4. Content includes: AI Strategy Conversation, Risk Assessment Demo, Procurement Support
+5. Each has 🎥 View Demo buttons
+
+The user says this is still broken and showing 3 videos across 2 rows instead of 1 row with 3 columns.

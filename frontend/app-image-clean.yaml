@@ -1,0 +1,13 @@
+﻿location: eastus
+properties:
+  configuration:
+    ingress:
+      external: true
+      targetPort: 8080
+  template:
+    scale:
+      minReplicas: 1
+    containers:
+    - name: main
+      image: rghbaiagentplatformacrep5ltv7ko7536.azurecr.io/azure-search-openai-demo/backend-rg-hb-ai-agent-platform:azd-deploy-1758575033
+      command: []    # clears any bad override
